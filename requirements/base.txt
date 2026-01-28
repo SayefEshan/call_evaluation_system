@@ -1,0 +1,17 @@
+# Base requirements
+Django>=5.0
+djangorestframework>=3.14
+celery>=5.3
+redis>=5.0
+python-dotenv>=1.0
+psycopg2-binary>=2.9
+django-htmx>=1.17
+whitenoise>=6.6
+
+# Transcription
+openai-whisper>=20231117
+torch>=2.0
+pyannote.audio>=3.1
+
+# AI/LLM
+ollama>=0.1
